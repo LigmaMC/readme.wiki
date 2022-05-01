@@ -10,4 +10,3 @@ If you would like to apply as a developer, please DM **ReallyLigma#2701** on Dis
 ***
 
 Special Thanks to all the contributors!
-[![Contributors][contributors-shield]][contributors-url]
